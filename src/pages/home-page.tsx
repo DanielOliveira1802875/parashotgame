@@ -68,7 +68,7 @@ export function HomePage() {
             <div className="animate-bob [transform:translateZ(0)] will-change-transform">
               <div className="story-card isolate overflow-hidden bg-white p-4 backdrop-blur-none [backface-visibility:hidden] [backdrop-filter:none] [contain:paint] [transform:translateZ(0)]">
                 <Illustration
-                  src="/images/logo.png"
+                  src="images/logo.png"
                   alt="Logo Paraquedas Mágico"
                   className="h-full w-full rounded-[1.5rem] object-cover"
                 />
