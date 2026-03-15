@@ -2,7 +2,6 @@ import { useEffect } from "react";
 import { ArrowDown, CircleCheckBig, Sparkles, Wind } from "lucide-react";
 import { useLocation } from "react-router-dom";
 import { GameCard } from "../components/game-card";
-import { Illustration } from "../components/illustration";
 import { SectionHeading } from "../components/section-heading";
 import { Badge } from "../components/ui/badge";
 import { buttonVariants } from "../components/ui/button";
@@ -11,6 +10,7 @@ import { games, homeHighlights } from "../lib/site-data";
 
 export function HomePage() {
   const location = useLocation();
+  const heroImageSrc = `${import.meta.env.BASE_URL}images/logo.png`;
 
   useEffect(() => {
     if ((location.state as { scrollTo?: string } | null)?.scrollTo === "jogos") {
@@ -67,10 +67,13 @@ export function HomePage() {
             <div className="absolute right-8 top-0 hidden h-16 w-16 rounded-full bg-[#d6ebff] blur-2xl sm:block" />
             <div className="animate-bob [transform:translateZ(0)] will-change-transform">
               <div className="story-card isolate overflow-hidden bg-white p-4 backdrop-blur-none [backface-visibility:hidden] [backdrop-filter:none] [contain:paint] [transform:translateZ(0)]">
-                <Illustration
-                  src="images/logo.png"
+                <img
+                  src={heroImageSrc}
                   alt="Logo Paraquedas Mágico"
-                  className="h-full w-full rounded-[1.5rem] object-cover"
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="sync"
+                  className="block h-full w-full rounded-[1.5rem] object-cover"
                 />
               </div>
             </div>
