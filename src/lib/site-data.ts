@@ -64,7 +64,7 @@ export const games: Game[] = [
       "Evitar movimentos muito bruscos se o grupo ainda está a aprender.",
     ],
     skills: ["Coordenação", "Escuta", "Ritmo", "Cooperação"],
-    illustration: "images/02-ondas-do-mar.svg",
+    illustration: "images/02-ondas-do-mar.png",
     illustrationAlt: "Crianças a brincar com o paraquedas na sala.",
   },
   {
@@ -95,7 +95,7 @@ export const games: Game[] = [
       "Manter o jogo longe de móveis ou cantos duros.",
     ],
     skills: ["Atenção", "Coordenação", "Partilha", "Contagem simples"],
-    illustration: "images/03-pipocas-saltitonas.svg",
+    illustration: "images/03-pipocas-saltitonas.png",
     illustrationAlt: "Crianças a lançar bolinhas no paraquedas.",
   },
   {
@@ -126,7 +126,7 @@ export const games: Game[] = [
       "Retirar objetos do chão para ninguém escorregar ou tropeçar.",
     ],
     skills: ["Atenção", "Tempo de reação", "Respiração", "Imaginação"],
-    illustration: "images/04-cogumelo-magico.svg",
+    illustration: "images/04-cogumelo-magico.png",
     illustrationAlt: "Crianças sentadas debaixo do paraquedas levantado.",
   },
   {
@@ -157,7 +157,7 @@ export const games: Game[] = [
       "Escolher pistas que não deixem sempre as mesmas crianças de fora.",
     ],
     skills: ["Escuta", "Linguagem", "Espera pela vez", "Orientação espacial"],
-    illustration: "images/05-troca-de-lugares.svg",
+    illustration: "images/05-troca-de-lugares.png",
     illustrationAlt: "Crianças a correr por baixo do paraquedas para trocar de lugar.",
   },
   {
@@ -188,7 +188,7 @@ export const games: Game[] = [
       "Se houver mais agitação, trocar a corrida por gatinhar.",
     ],
     skills: ["Confiança", "Motricidade grossa", "Espera pela vez", "Cooperação"],
-    illustration: "images/06-tunel-colorido.svg",
+    illustration: "images/06-tunel-colorido.png",
     illustrationAlt: "Uma criança a passar por baixo do paraquedas em forma de túnel.",
   },
   {
@@ -219,7 +219,7 @@ export const games: Game[] = [
       "Escolher uma história curta, adequada à atenção desta faixa etária.",
     ],
     skills: ["Linguagem", "Imaginação", "Atenção", "Regulação"],
-    illustration: "images/07-hora-da-historia.svg",
+    illustration: "images/07-hora-da-historia.png",
     illustrationAlt: "Crianças sentadas no paraquedas a ouvir uma história.",
   },
 ];
