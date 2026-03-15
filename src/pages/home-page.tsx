@@ -3,7 +3,6 @@ import { ArrowDown, CircleCheckBig, Sparkles, Wind } from "lucide-react";
 import { useLocation } from "react-router-dom";
 import { GameCard } from "../components/game-card";
 import { SectionHeading } from "../components/section-heading";
-import { Badge } from "../components/ui/badge";
 import { buttonVariants } from "../components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
 import { games, homeHighlights } from "../lib/site-data";
@@ -29,11 +28,6 @@ export function HomePage() {
       <section className="section-shell">
         <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <div className="space-y-7">
-            <div className="flex flex-wrap gap-3">
-              <Badge variant="peach">Caixa surpresa</Badge>
-              <Badge variant="sky">3,7 m e 12 pegas</Badge>
-            </div>
-
             <div className="space-y-5">
               <h1 className="max-w-xl text-5xl font-extrabold leading-[0.94] text-foreground sm:text-6xl lg:text-7xl">
                 Um paraquedas cheio de jogos, cor e cooperação
